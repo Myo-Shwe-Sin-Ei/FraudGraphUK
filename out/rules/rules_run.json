@@ -1,0 +1,201 @@
+{
+  "database": "fraudgraph3",
+  "started": "2026-09-12 02:05",
+  "thresholds": {
+    "hub": 100,
+    "layering": 2,
+    "controller": 100,
+    "officer": 100
+  },
+  "rules": {
+    "hub_all": {
+      "flagged_in_scope": 14966,
+      "real": 14906,
+      "synthetic": 60,
+      "rows_before_scope_filter": 14969,
+      "ranking_rows": 50000,
+      "seconds": 3.6
+    },
+    "layering_all": {
+      "flagged_in_scope": 1841,
+      "real": 1793,
+      "synthetic": 48,
+      "rows_before_scope_filter": 2141,
+      "ranking_rows": 50000,
+      "seconds": 3.8
+    },
+    "controller_all": {
+      "flagged_in_scope": 600,
+      "real": 499,
+      "synthetic": 101,
+      "rows_before_scope_filter": 759,
+      "ranking_rows": 50000,
+      "seconds": 3.0
+    },
+    "officer_all": {
+      "flagged_in_scope": 1148,
+      "real": 1047,
+      "synthetic": 101,
+      "rows_before_scope_filter": 19838,
+      "ranking_rows": 50000,
+      "seconds": 4.3
+    },
+    "hub_current": {
+      "flagged_in_scope": 14966,
+      "real": 14906,
+      "synthetic": 60,
+      "rows_before_scope_filter": 14969,
+      "ranking_rows": 50000,
+      "seconds": 3.2
+    },
+    "layering_current": {
+      "flagged_in_scope": 1455,
+      "real": 1416,
+      "synthetic": 39,
+      "rows_before_scope_filter": 1654,
+      "ranking_rows": 50000,
+      "seconds": 3.3
+    },
+    "controller_current": {
+      "flagged_in_scope": 249,
+      "real": 249,
+      "synthetic": 0,
+      "rows_before_scope_filter": 310,
+      "ranking_rows": 50000,
+      "seconds": 2.8
+    },
+    "officer_current": {
+      "flagged_in_scope": 0,
+      "real": 0,
+      "synthetic": 0,
+      "rows_before_scope_filter": 18690,
+      "ranking_rows": 50000,
+      "seconds": 4.1
+    }
+  },
+  "sweeps": {
+    "hub@100": {
+      "flagged": 14966,
+      "overlap_with_published_cut": 14966
+    },
+    "hub@1000": {
+      "flagged": 4624,
+      "overlap_with_published_cut": 4624
+    },
+    "hub@5000": {
+      "flagged": 2688,
+      "overlap_with_published_cut": 2688
+    },
+    "layering@2": {
+      "flagged": 1841,
+      "overlap_with_published_cut": 1841
+    },
+    "layering@3": {
+      "flagged": 302,
+      "overlap_with_published_cut": 302
+    },
+    "layering@4": {
+      "flagged": 83,
+      "overlap_with_published_cut": 83
+    },
+    "controller@25": {
+      "flagged": 1583,
+      "overlap_with_published_cut": 600
+    },
+    "controller@50": {
+      "flagged": 930,
+      "overlap_with_published_cut": 600
+    },
+    "controller@75": {
+      "flagged": 716,
+      "overlap_with_published_cut": 600
+    },
+    "controller@100": {
+      "flagged": 600,
+      "overlap_with_published_cut": 600
+    },
+    "controller@150": {
+      "flagged": 380,
+      "overlap_with_published_cut": 380
+    },
+    "controller@200": {
+      "flagged": 331,
+      "overlap_with_published_cut": 331
+    },
+    "controller@500": {
+      "flagged": 227,
+      "overlap_with_published_cut": 227
+    },
+    "officer@20": {
+      "flagged": 3026,
+      "overlap_with_published_cut": 1148
+    },
+    "officer@50": {
+      "flagged": 1912,
+      "overlap_with_published_cut": 1148
+    },
+    "officer@100": {
+      "flagged": 1148,
+      "overlap_with_published_cut": 1148
+    }
+  },
+  "plant_share_raw_top100": {
+    "hub_all": 0,
+    "layering_all": 13,
+    "controller_all": 0,
+    "officer_all": 0,
+    "hub_current": 0,
+    "layering_current": 12,
+    "controller_current": 0,
+    "officer_current": 25,
+    "red_flag_count": 3
+  },
+  "check": {
+    "passed": true,
+    "rules": {
+      "hub": {
+        "live_real": 14906,
+        "predicted": 15156,
+        "only_live": 0,
+        "only_predicted": 250,
+        "only_predicted_unexplained": []
+      },
+      "layering": {
+        "live_real": 1793,
+        "predicted": 1918,
+        "only_live": 0,
+        "only_predicted": 125,
+        "only_predicted_unexplained": []
+      },
+      "controller": {
+        "live_real": 499,
+        "predicted": 518,
+        "only_live": 0,
+        "only_predicted": 19,
+        "only_predicted_unexplained": []
+      },
+      "officer": {
+        "live_real": 1047,
+        "predicted": 1047,
+        "only_live": 0,
+        "only_predicted": 0,
+        "only_predicted_unexplained": []
+      }
+    }
+  },
+  "red_flag_distribution": {
+    "0": 33087,
+    "1": 15450,
+    "2": 1291,
+    "3": 165,
+    "4": 7
+  },
+  "red_flag_distribution_real_only": {
+    "0": 32804,
+    "1": 15317,
+    "2": 1216,
+    "3": 156,
+    "4": 7
+  },
+  "minutes": 4.7
+}

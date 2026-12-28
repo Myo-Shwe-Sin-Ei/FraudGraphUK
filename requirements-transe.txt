@@ -1,0 +1,67 @@
+# Version record for the `fgu2-transe` environment, the separate environment TransE was
+# trained in (scripts/train_transe.py). Every version below is the one installed in that
+# environment (`python -m pip list --format=freeze`, 1 Oct 2026); Python 3.8.20 came from the
+# conda `defaults` channel, everything else from PyPI.
+#
+# transfer/transe_env.ps1 builds the environment and pins only Python 3.8, torch 2.4.1 and
+# PyKEEN 1.10.2. To rebuild it with every package at the recorded version instead:
+#   conda create -n fgu2-transe python=3.8.20
+#   conda activate fgu2-transe
+#   pip install -r requirements-transe.txt --extra-index-url https://download.pytorch.org/whl/cu121
+# torch 2.4.1+cu121 is the CUDA 12.1 build and comes only from the PyTorch index above.
+# The fixed TransE settings are in scripts/transe_config.py.
+alembic==1.14.1
+certifi==2026.7.22
+charset-normalizer==3.5.1
+class_resolver==0.4.3
+click==8.1.8
+click-default-group==1.2.4
+colorama==0.4.6
+colorlog==6.12.0
+dataclasses-json==0.6.7
+docdata==0.0.3
+filelock==3.16.1
+fsspec==2025.3.0
+greenlet==3.1.1
+idna==3.15
+importlib_metadata==8.5.0
+importlib_resources==6.4.5
+Jinja2==3.1.6
+joblib==1.4.2
+Mako==1.3.12
+MarkupSafe==2.1.5
+marshmallow==3.22.0
+more-click==0.1.2
+more-itertools==10.5.0
+mpmath==1.3.0
+mypy_extensions==1.1.0
+networkx==3.1
+numpy==1.24.4
+optuna==4.5.0
+packaging==26.2
+pandas==2.0.3
+pip==25.0.1
+pykeen==1.10.2
+pystow==0.5.6
+python-dateutil==2.9.0.post0
+pytz==2026.3.post1
+PyYAML==6.0.3
+requests==2.32.4
+scikit-learn==1.3.2
+scipy==1.10.1
+setuptools==75.1.0
+six==1.17.0
+SQLAlchemy==2.0.52
+sympy==1.13.3
+tabulate==0.9.0
+threadpoolctl==3.5.0
+torch==2.4.1+cu121
+torch-max-mem==0.1.3
+torch-ppr==0.0.8
+tqdm==4.70.0
+typing_extensions==4.13.2
+typing-inspect==0.9.0
+tzdata==2026.3
+urllib3==2.2.3
+wheel==0.44.0
+zipp==3.20.2

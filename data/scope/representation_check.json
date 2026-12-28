@@ -1,0 +1,102 @@
+{
+  "pass_criterion": 0.6,
+  "seed": 42,
+  "corpus": {
+    "synthetic_median": 254.0,
+    "real_median": 250.0,
+    "synthetic_mean": 266.19,
+    "real_mean": 262.0288,
+    "auc": 0.5374,
+    "pass": true
+  },
+  "corpus_input": "FraudGraph3\\out\\full\\cache\\walks_uri.txt",
+  "vectors": [
+    {
+      "reading": "all 500 synthetic",
+      "features": "raw vectors",
+      "model": "gradient boosting",
+      "auc": 0.8156,
+      "pass": false
+    },
+    {
+      "reading": "all 500 synthetic",
+      "features": "raw vectors",
+      "model": "logistic regression",
+      "auc": 0.8738,
+      "pass": false
+    },
+    {
+      "reading": "all 500 synthetic",
+      "features": "L2-normalised",
+      "model": "gradient boosting",
+      "auc": 0.8156,
+      "pass": false
+    },
+    {
+      "reading": "all 500 synthetic",
+      "features": "L2-normalised",
+      "model": "logistic regression",
+      "auc": 0.8702,
+      "pass": false
+    },
+    {
+      "reading": "200 twins alone",
+      "features": "raw vectors",
+      "model": "gradient boosting",
+      "auc": 0.6447,
+      "pass": false
+    },
+    {
+      "reading": "200 twins alone",
+      "features": "raw vectors",
+      "model": "logistic regression",
+      "auc": 0.751,
+      "pass": false
+    },
+    {
+      "reading": "200 twins alone",
+      "features": "L2-normalised",
+      "model": "gradient boosting",
+      "auc": 0.6103,
+      "pass": false
+    },
+    {
+      "reading": "200 twins alone",
+      "features": "L2-normalised",
+      "model": "logistic regression",
+      "auc": 0.7436,
+      "pass": false
+    }
+  ],
+  "norm": [
+    {
+      "reading": "all 500 synthetic",
+      "auc": 0.4997
+    },
+    {
+      "reading": "200 twins alone",
+      "auc": 0.441
+    }
+  ],
+  "vectors_input": "FraudGraph3\\out\\full\\embedding",
+  "names": [
+    {
+      "half": "pre-walk",
+      "synthetic_surnames": 1098,
+      "people_per_surname": 1.294,
+      "real_people_per_surname": 3.635,
+      "ratio": 0.356,
+      "pass": true
+    },
+    {
+      "half": "post-walk",
+      "n_tokens": 1066,
+      "mean_cosine": 0.3827,
+      "frequency_matched_real": 0.3321,
+      "null_pct": 95,
+      "null_cut": 0.3506,
+      "pass": false
+    }
+  ],
+  "names_input": "FraudGraph3\\out\\full\\embedding"
+}

@@ -1,0 +1,165 @@
+{
+  "criterion": 0.6,
+  "seed": 42,
+  "results": [
+    {
+      "arm": "owl2vec",
+      "comparison": "cohort-matched",
+      "reading": "all 500 synthetic",
+      "model": "gradient boosting",
+      "auc": 0.8156,
+      "ci": [
+        0.8017,
+        0.8294
+      ],
+      "pass": false
+    },
+    {
+      "arm": "owl2vec",
+      "comparison": "cohort-matched",
+      "reading": "all 500 synthetic",
+      "model": "logistic regression",
+      "auc": 0.8702,
+      "ci": [
+        0.8557,
+        0.8847
+      ],
+      "pass": false
+    },
+    {
+      "arm": "owl2vec",
+      "comparison": "cohort-matched",
+      "reading": "200 twins alone",
+      "model": "gradient boosting",
+      "auc": 0.6103,
+      "ci": [
+        0.573,
+        0.6477
+      ],
+      "pass": false
+    },
+    {
+      "arm": "owl2vec",
+      "comparison": "cohort-matched",
+      "reading": "200 twins alone",
+      "model": "logistic regression",
+      "auc": 0.7436,
+      "ci": [
+        0.7105,
+        0.7767
+      ],
+      "pass": false
+    },
+    {
+      "arm": "owl2vec",
+      "comparison": "rule-constrained",
+      "reading": "200 twins alone",
+      "model": "gradient boosting",
+      "auc": 0.6288,
+      "ci": [
+        0.5633,
+        0.6944
+      ],
+      "pass": false
+    },
+    {
+      "arm": "owl2vec",
+      "comparison": "rule-constrained",
+      "reading": "200 twins alone",
+      "model": "logistic regression",
+      "auc": 0.7092,
+      "ci": [
+        0.6565,
+        0.762
+      ],
+      "pass": false
+    },
+    {
+      "arm": "transe",
+      "comparison": "cohort-matched",
+      "reading": "all 500 synthetic",
+      "model": "gradient boosting",
+      "auc": 0.7736,
+      "ci": [
+        0.7638,
+        0.7834
+      ],
+      "pass": false
+    },
+    {
+      "arm": "transe",
+      "comparison": "cohort-matched",
+      "reading": "all 500 synthetic",
+      "model": "logistic regression",
+      "auc": 0.7898,
+      "ci": [
+        0.7557,
+        0.8239
+      ],
+      "pass": false
+    },
+    {
+      "arm": "transe",
+      "comparison": "cohort-matched",
+      "reading": "200 twins alone",
+      "model": "gradient boosting",
+      "auc": 0.5674,
+      "ci": [
+        0.5288,
+        0.6061
+      ],
+      "pass": true
+    },
+    {
+      "arm": "transe",
+      "comparison": "cohort-matched",
+      "reading": "200 twins alone",
+      "model": "logistic regression",
+      "auc": 0.5665,
+      "ci": [
+        0.5181,
+        0.6149
+      ],
+      "pass": true
+    },
+    {
+      "arm": "transe",
+      "comparison": "rule-constrained",
+      "reading": "200 twins alone",
+      "model": "gradient boosting",
+      "auc": 0.4709,
+      "ci": [
+        0.4433,
+        0.4985
+      ],
+      "pass": true
+    },
+    {
+      "arm": "transe",
+      "comparison": "rule-constrained",
+      "reading": "200 twins alone",
+      "model": "logistic regression",
+      "auc": 0.5277,
+      "ci": [
+        0.4708,
+        0.5846
+      ],
+      "pass": true
+    }
+  ],
+  "verdict": {
+    "walk_cohort": 0.7436,
+    "walk_constrained": 0.7092,
+    "transe_cohort": 0.5665,
+    "transe_constrained": 0.5277
+  },
+  "walk_vectors": "out/full/embedding (the run of record)",
+  "in_graph_occupancy": {
+    "twins": 1.05,
+    "cohort-matched": 19.13,
+    "rule-constrained": 1.05
+  },
+  "arm_split": true,
+  "reproduces_step_9b": true,
+  "note": "A diagnosis, not a gate: it changes no ranking and no reported figure. The walk arm's cohort-matched reading reproduces what step 9b recorded, which is what licenses the rest. The lexical ablation refuted the lexical reading: the walk arm still separates the twins without the lexical document, although its walks still carry each literal value as one token."
+}

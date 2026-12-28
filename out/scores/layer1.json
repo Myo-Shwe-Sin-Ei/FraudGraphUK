@@ -1,0 +1,204 @@
+{
+  "judged_rows": 344,
+  "unjudged_rows": 0,
+  "partial": false,
+  "arms": {
+    "rules": {
+      "list": "red_flag_count",
+      "at": {
+        "25": {
+          "judged": 25,
+          "A": 9,
+          "B": 16,
+          "C": 0,
+          "precision": 0.36,
+          "wilson95": [
+            0.2025,
+            0.5548
+          ],
+          "c_rate": 0.0
+        },
+        "50": {
+          "judged": 50,
+          "A": 9,
+          "B": 41,
+          "C": 0,
+          "precision": 0.18,
+          "wilson95": [
+            0.0977,
+            0.308
+          ],
+          "c_rate": 0.0
+        },
+        "100": {
+          "judged": 100,
+          "A": 20,
+          "B": 80,
+          "C": 0,
+          "precision": 0.2,
+          "wilson95": [
+            0.1334,
+            0.2888
+          ],
+          "c_rate": 0.0
+        }
+      }
+    },
+    "owl2vec": {
+      "list": "owl2vec:isolation_forest",
+      "at": {
+        "25": {
+          "judged": 25,
+          "A": 0,
+          "B": 25,
+          "C": 0,
+          "precision": 0.0,
+          "wilson95": [
+            0.0,
+            0.1332
+          ],
+          "c_rate": 0.0
+        },
+        "50": {
+          "judged": 50,
+          "A": 0,
+          "B": 50,
+          "C": 0,
+          "precision": 0.0,
+          "wilson95": [
+            0.0,
+            0.0713
+          ],
+          "c_rate": 0.0
+        },
+        "100": {
+          "judged": 100,
+          "A": 1,
+          "B": 99,
+          "C": 0,
+          "precision": 0.01,
+          "wilson95": [
+            0.0018,
+            0.0545
+          ],
+          "c_rate": 0.0
+        }
+      }
+    },
+    "transe": {
+      "list": "transe:isolation_forest",
+      "at": {
+        "25": {
+          "judged": 25,
+          "A": 1,
+          "B": 24,
+          "C": 0,
+          "precision": 0.04,
+          "wilson95": [
+            0.0071,
+            0.1954
+          ],
+          "c_rate": 0.0
+        },
+        "50": {
+          "judged": 50,
+          "A": 1,
+          "B": 49,
+          "C": 0,
+          "precision": 0.02,
+          "wilson95": [
+            0.0035,
+            0.105
+          ],
+          "c_rate": 0.0
+        },
+        "100": {
+          "judged": 100,
+          "A": 1,
+          "B": 99,
+          "C": 0,
+          "precision": 0.01,
+          "wilson95": [
+            0.0018,
+            0.0545
+          ],
+          "c_rate": 0.0
+        }
+      }
+    }
+  },
+  "base_rate": {
+    "judged": 50,
+    "A": 1,
+    "B": 48,
+    "C": 1,
+    "precision": 0.0204,
+    "wilson95": [
+      0.0036,
+      0.1069
+    ],
+    "c_rate": 0.02
+  },
+  "mcnemar": [
+    {
+      "a": "rules",
+      "b": "owl2vec",
+      "shared_top100": 0,
+      "A_ranked_by_a_only": 20,
+      "A_ranked_by_b_only": 1,
+      "discordant": 21,
+      "p_exact": 2.1e-05,
+      "p_fisher": 8.05e-06,
+      "underpowered": false
+    },
+    {
+      "a": "rules",
+      "b": "transe",
+      "shared_top100": 0,
+      "A_ranked_by_a_only": 20,
+      "A_ranked_by_b_only": 1,
+      "discordant": 21,
+      "p_exact": 2.1e-05,
+      "p_fisher": 8.05e-06,
+      "underpowered": false
+    },
+    {
+      "a": "owl2vec",
+      "b": "transe",
+      "shared_top100": 6,
+      "A_ranked_by_a_only": 1,
+      "A_ranked_by_b_only": 1,
+      "discordant": 2,
+      "p_exact": 1.0,
+      "p_fisher": 1.0,
+      "underpowered": true
+    }
+  ],
+  "kappa": {
+    "n": 68,
+    "agreement": 1.0,
+    "cohen_kappa": 1.0,
+    "unjudged_repeat_rows": 0
+  },
+  "fisher_vs_base": {
+    "rules": 0.00213,
+    "owl2vec": 0.551,
+    "transe": 0.551
+  },
+  "plant_share_raw_top100": {
+    "rules:hub": 0,
+    "rules:layering": 15,
+    "rules:controller": 0,
+    "rules:officer": 0,
+    "rules:red_flag_count": 3,
+    "baseline:random": 1,
+    "transe:isolation_forest": 0,
+    "transe:random_forest": 0,
+    "transe:logistic_regression": 0,
+    "transe:cosine": 2,
+    "owl2vec:isolation_forest": 1,
+    "owl2vec:random_forest": 0,
+    "owl2vec:logistic_regression": 0,
+    "owl2vec:cosine": 2
+  }
+}

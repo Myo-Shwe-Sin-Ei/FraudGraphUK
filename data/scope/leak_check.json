@@ -1,0 +1,64 @@
+{
+  "pass_criterion": 0.6,
+  "seed": 42,
+  "results": [
+    {
+      "reading": "all 500 synthetic",
+      "model": "gradient boosting",
+      "auc": 0.6594,
+      "ci_low": 0.6338,
+      "ci_high": 0.685,
+      "pass": false
+    },
+    {
+      "reading": "all 500 synthetic",
+      "model": "logistic regression",
+      "auc": 0.6363,
+      "ci_low": 0.6062,
+      "ci_high": 0.6663,
+      "pass": false
+    },
+    {
+      "reading": "200 twins alone",
+      "model": "gradient boosting",
+      "auc": 0.506,
+      "ci_low": 0.4747,
+      "ci_high": 0.5373,
+      "pass": true
+    },
+    {
+      "reading": "200 twins alone",
+      "model": "logistic regression",
+      "auc": 0.4695,
+      "ci_low": 0.4415,
+      "ci_high": 0.4975,
+      "pass": true
+    },
+    {
+      "reading": "339 companies carrying no officer nominee",
+      "model": "gradient boosting",
+      "auc": 0.5303,
+      "ci_low": 0.5149,
+      "ci_high": 0.5458,
+      "pass": true
+    },
+    {
+      "reading": "339 companies carrying no officer nominee",
+      "model": "logistic regression",
+      "auc": 0.4695,
+      "ci_low": 0.4538,
+      "ci_high": 0.4852,
+      "pass": true
+    }
+  ],
+  "headline_pass": true,
+  "criterial_readings": [
+    "200 twins alone",
+    "339 companies carrying no officer nominee"
+  ],
+  "reported_not_criterial": [
+    "all 500 synthetic"
+  ],
+  "d59": "The criterion applies to the readings with no typology in them. The full reading contains the officer overlay, which D49 expresses as an extra appointment, so officer count and every attached-person aggregate encode the typology on the 161 plants carrying a nominee: British share separates those at 0.367 and the rest at 0.488, officer count at 0.682 and 0.495. It is reported in full and is not a pass criterion, on the same ground R28 already excludes occupancy and degree from the feature set.",
+  "note": "The company number is excluded from the feature set in every encoding, by value and by form (D51 as corrected). R18 mints the synthetic numbers above the register's maximum because 7,557,360 of the numbers inside its range are absent from both files and are most likely real dissolved companies; a value feature therefore separates the two sets by construction, measures a channel no arm can read, and pins the metric at 1.000 where it can no longer report a real leak."
+}

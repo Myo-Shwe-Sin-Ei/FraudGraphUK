@@ -1,0 +1,27 @@
+{
+  "scope_real": 49500,
+  "scope_synthetic": 500,
+  "expansion_owners": 5392,
+  "expansion_grand": 2194,
+  "nodes": {
+    "Company": 134340,
+    "Person": 255789,
+    "Organisation": 13112,
+    "Address": 63970,
+    "Jurisdiction": 59
+  },
+  "edges": {
+    "HAS_OFFICER": 188555,
+    "HAD_OFFICER": 78594,
+    "HAS_BENEFICIAL_OWNER": 65976,
+    "HAD_BENEFICIAL_OWNER": 16738,
+    "REGISTERED_AT": 59516,
+    "LOCATED_AT": 33804,
+    "LINKED_TO": 960,
+    "INTERMEDIARY_FOR": 41942,
+    "INCORPORATED_IN": 115878
+  },
+  "heldout": 1000,
+  "icij": true,
+  "built": "2026-09-12 01:51"
+}

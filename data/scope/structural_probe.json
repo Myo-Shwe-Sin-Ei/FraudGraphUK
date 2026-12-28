@@ -1,0 +1,115 @@
+{
+  "twins": 200,
+  "eligible_real": 31805,
+  "unconstrained": {
+    "auc": 0.642,
+    "ci": [
+      0.6022,
+      0.6818
+    ]
+  },
+  "corrected": {
+    "auc": 0.5465,
+    "ci": [
+      0.5169,
+      0.576
+    ],
+    "means": {
+      "addr": {
+        "twin": 1.055,
+        "real": 1.052
+      },
+      "n_off": {
+        "twin": 2.915,
+        "real": 3.32
+      },
+      "off_shared": {
+        "twin": 0.24,
+        "real": 0.215
+      },
+      "off_dob": {
+        "twin": 0.8872,
+        "real": 0.8842
+      },
+      "off_brit": {
+        "twin": 0.6853,
+        "real": 0.7299
+      },
+      "off_corp": {
+        "twin": 0.0339,
+        "real": 0.0304
+      },
+      "n_own": {
+        "twin": 1.31,
+        "real": 1.417
+      },
+      "own_shared": {
+        "twin": 0.01,
+        "real": 0.027
+      },
+      "own_stamp": {
+        "twin": 3.955,
+        "real": 3.54
+      },
+      "own_corp": {
+        "twin": 0.0075,
+        "real": 0.014
+      },
+      "own_dob": {
+        "twin": 0.9225,
+        "real": 0.918
+      },
+      "stmt": {
+        "twin": 0.07,
+        "real": 0.088
+      }
+    },
+    "importance": {
+      "own_shared": 0.0201,
+      "n_own": 0.0187,
+      "own_stamp": 0.0139,
+      "off_brit": 0.0076,
+      "own_corp": 0.0019,
+      "own_dob": 0.0006,
+      "stmt": -0.0006,
+      "off_shared": -0.0012,
+      "addr": -0.0029,
+      "off_corp": -0.0034,
+      "off_dob": -0.0045,
+      "n_off": -0.0058
+    },
+    "top_k": {
+      "25": {
+        "twin_share": 0.24,
+        "lift": 1.44,
+        "caught": 6
+      },
+      "50": {
+        "twin_share": 0.2,
+        "lift": 1.2,
+        "caught": 10
+      },
+      "100": {
+        "twin_share": 0.16,
+        "lift": 0.96,
+        "caught": 16
+      },
+      "200": {
+        "twin_share": 0.195,
+        "lift": 1.17,
+        "caught": 39
+      },
+      "500": {
+        "twin_share": 0.202,
+        "lift": 1.212,
+        "caught": 101
+      }
+    }
+  },
+  "null": {
+    "shuffles": 30,
+    "mean": 0.4977,
+    "max": 0.561,
+    "verdict": "INSIDE the null band"
+  }
+}

@@ -1,0 +1,2471 @@
+{
+  "seed": 42,
+  "scope": 50000,
+  "arms": {
+    "transe": {
+      "vectors": 50000,
+      "dim": 100,
+      "nn_gate": {
+        "probe": 50,
+        "top": 10,
+        "hit_rate": 0.12,
+        "chance": 0.00061178,
+        "lift": 196.1
+      },
+      "cosine": true,
+      "link_prediction": {
+        "scored": 1000,
+        "skipped": 0,
+        "candidates": 100,
+        "mrr": 0.2597,
+        "chance_mrr": 0.0515,
+        "lift": 5.0,
+        "hits_at_1": 0.186,
+        "hits_at_10": 0.389,
+        "by_property": {
+          "hasBeneficialOwner": {
+            "n": 500,
+            "mrr": 0.352
+          },
+          "registeredAt": {
+            "n": 500,
+            "mrr": 0.1673
+          }
+        }
+      }
+    },
+    "owl2vec": {
+      "vectors": 50000,
+      "dim": 100,
+      "nn_gate": {
+        "probe": 50,
+        "top": 10,
+        "hit_rate": 0.32,
+        "chance": 0.00064779,
+        "lift": 494.0
+      },
+      "cosine": true,
+      "link_prediction": {
+        "scored": 1000,
+        "skipped": 0,
+        "candidates": 100,
+        "mrr": 0.1136,
+        "chance_mrr": 0.0515,
+        "lift": 2.2,
+        "hits_at_1": 0.06,
+        "hits_at_10": 0.199,
+        "by_property": {
+          "hasBeneficialOwner": {
+            "n": 500,
+            "mrr": 0.1064
+          },
+          "registeredAt": {
+            "n": 500,
+            "mrr": 0.1208
+          }
+        }
+      }
+    }
+  },
+  "layer3": {
+    "rule_recovery": [
+      {
+        "detector": "baseline:random",
+        "target": "hub",
+        "auc": 0.4997,
+        "p_at_100": 0.27
+      },
+      {
+        "detector": "baseline:random",
+        "target": "layering",
+        "auc": 0.4957,
+        "p_at_100": 0.02
+      },
+      {
+        "detector": "baseline:random",
+        "target": "controller",
+        "auc": 0.5198,
+        "p_at_100": 0.03
+      },
+      {
+        "detector": "baseline:random",
+        "target": "officer",
+        "auc": 0.507,
+        "p_at_100": 0.03
+      },
+      {
+        "detector": "baseline:random",
+        "target": "red_flag_count",
+        "auc": 0.4988,
+        "p_at_100": 0.32
+      },
+      {
+        "detector": "transe:isolation_forest",
+        "target": "hub",
+        "auc": 0.483,
+        "p_at_100": 0.25
+      },
+      {
+        "detector": "transe:isolation_forest",
+        "target": "layering",
+        "auc": 0.6239,
+        "p_at_100": 0.09
+      },
+      {
+        "detector": "transe:isolation_forest",
+        "target": "controller",
+        "auc": 0.4661,
+        "p_at_100": 0.0
+      },
+      {
+        "detector": "transe:isolation_forest",
+        "target": "officer",
+        "auc": 0.5378,
+        "p_at_100": 0.03
+      },
+      {
+        "detector": "transe:isolation_forest",
+        "target": "red_flag_count",
+        "auc": 0.4977,
+        "p_at_100": 0.33
+      },
+      {
+        "detector": "transe:random_forest",
+        "target": "hub",
+        "auc": 0.6499,
+        "p_at_100": 1.0
+      },
+      {
+        "detector": "transe:random_forest",
+        "target": "layering",
+        "auc": 0.6577,
+        "p_at_100": 0.0
+      },
+      {
+        "detector": "transe:random_forest",
+        "target": "controller",
+        "auc": 0.6621,
+        "p_at_100": 0.0
+      },
+      {
+        "detector": "transe:random_forest",
+        "target": "officer",
+        "auc": 0.8681,
+        "p_at_100": 0.0
+      },
+      {
+        "detector": "transe:random_forest",
+        "target": "red_flag_count",
+        "auc": 0.6764,
+        "p_at_100": 1.0
+      },
+      {
+        "detector": "transe:logistic_regression",
+        "target": "hub",
+        "auc": 0.6107,
+        "p_at_100": 0.75
+      },
+      {
+        "detector": "transe:logistic_regression",
+        "target": "layering",
+        "auc": 0.5735,
+        "p_at_100": 0.07
+      },
+      {
+        "detector": "transe:logistic_regression",
+        "target": "controller",
+        "auc": 0.6029,
+        "p_at_100": 0.02
+      },
+      {
+        "detector": "transe:logistic_regression",
+        "target": "officer",
+        "auc": 0.7847,
+        "p_at_100": 0.22
+      },
+      {
+        "detector": "transe:logistic_regression",
+        "target": "red_flag_count",
+        "auc": 0.6253,
+        "p_at_100": 0.89
+      },
+      {
+        "detector": "transe:cosine",
+        "target": "hub",
+        "auc": 0.5798,
+        "p_at_100": 0.57
+      },
+      {
+        "detector": "transe:cosine",
+        "target": "layering",
+        "auc": 0.5288,
+        "p_at_100": 0.05
+      },
+      {
+        "detector": "transe:cosine",
+        "target": "controller",
+        "auc": 0.6153,
+        "p_at_100": 0.05
+      },
+      {
+        "detector": "transe:cosine",
+        "target": "officer",
+        "auc": 0.6529,
+        "p_at_100": 0.06
+      },
+      {
+        "detector": "transe:cosine",
+        "target": "red_flag_count",
+        "auc": 0.5863,
+        "p_at_100": 0.62
+      },
+      {
+        "detector": "owl2vec:isolation_forest",
+        "target": "hub",
+        "auc": 0.4346,
+        "p_at_100": 0.31
+      },
+      {
+        "detector": "owl2vec:isolation_forest",
+        "target": "layering",
+        "auc": 0.7065,
+        "p_at_100": 0.21
+      },
+      {
+        "detector": "owl2vec:isolation_forest",
+        "target": "controller",
+        "auc": 0.5207,
+        "p_at_100": 0.0
+      },
+      {
+        "detector": "owl2vec:isolation_forest",
+        "target": "officer",
+        "auc": 0.6663,
+        "p_at_100": 0.04
+      },
+      {
+        "detector": "owl2vec:isolation_forest",
+        "target": "red_flag_count",
+        "auc": 0.4695,
+        "p_at_100": 0.42
+      },
+      {
+        "detector": "owl2vec:random_forest",
+        "target": "hub",
+        "auc": 0.8123,
+        "p_at_100": 1.0
+      },
+      {
+        "detector": "owl2vec:random_forest",
+        "target": "layering",
+        "auc": 0.6425,
+        "p_at_100": 0.01
+      },
+      {
+        "detector": "owl2vec:random_forest",
+        "target": "controller",
+        "auc": 0.7094,
+        "p_at_100": 0.02
+      },
+      {
+        "detector": "owl2vec:random_forest",
+        "target": "officer",
+        "auc": 0.7049,
+        "p_at_100": 0.0
+      },
+      {
+        "detector": "owl2vec:random_forest",
+        "target": "red_flag_count",
+        "auc": 0.8095,
+        "p_at_100": 1.0
+      },
+      {
+        "detector": "owl2vec:logistic_regression",
+        "target": "hub",
+        "auc": 0.8463,
+        "p_at_100": 0.96
+      },
+      {
+        "detector": "owl2vec:logistic_regression",
+        "target": "layering",
+        "auc": 0.6612,
+        "p_at_100": 0.04
+      },
+      {
+        "detector": "owl2vec:logistic_regression",
+        "target": "controller",
+        "auc": 0.7328,
+        "p_at_100": 0.07
+      },
+      {
+        "detector": "owl2vec:logistic_regression",
+        "target": "officer",
+        "auc": 0.6939,
+        "p_at_100": 0.04
+      },
+      {
+        "detector": "owl2vec:logistic_regression",
+        "target": "red_flag_count",
+        "auc": 0.8407,
+        "p_at_100": 0.99
+      },
+      {
+        "detector": "owl2vec:cosine",
+        "target": "hub",
+        "auc": 0.6633,
+        "p_at_100": 0.91
+      },
+      {
+        "detector": "owl2vec:cosine",
+        "target": "layering",
+        "auc": 0.2246,
+        "p_at_100": 0.0
+      },
+      {
+        "detector": "owl2vec:cosine",
+        "target": "controller",
+        "auc": 0.4805,
+        "p_at_100": 0.0
+      },
+      {
+        "detector": "owl2vec:cosine",
+        "target": "officer",
+        "auc": 0.3103,
+        "p_at_100": 0.01
+      },
+      {
+        "detector": "owl2vec:cosine",
+        "target": "red_flag_count",
+        "auc": 0.6101,
+        "p_at_100": 0.92
+      }
+    ],
+    "complementarity": [
+      {
+        "a": "baseline:random",
+        "b": "owl2vec:cosine",
+        "top100_overlap": 0,
+        "rbo": 0.0001,
+        "spearman": 0.0003
+      },
+      {
+        "a": "baseline:random",
+        "b": "owl2vec:isolation_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": -0.0038
+      },
+      {
+        "a": "baseline:random",
+        "b": "owl2vec:logistic_regression",
+        "top100_overlap": 0,
+        "rbo": 0.0004,
+        "spearman": -0.0008
+      },
+      {
+        "a": "baseline:random",
+        "b": "owl2vec:random_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0001,
+        "spearman": -0.0013
+      },
+      {
+        "a": "baseline:random",
+        "b": "rules:controller",
+        "top100_overlap": 0,
+        "rbo": 0.0006,
+        "spearman": 0.0009
+      },
+      {
+        "a": "baseline:random",
+        "b": "rules:hub",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": 0.0051
+      },
+      {
+        "a": "baseline:random",
+        "b": "rules:layering",
+        "top100_overlap": 0,
+        "rbo": 0.0001,
+        "spearman": -0.0007
+      },
+      {
+        "a": "baseline:random",
+        "b": "rules:officer",
+        "top100_overlap": 1,
+        "rbo": 0.001,
+        "spearman": -0.003
+      },
+      {
+        "a": "baseline:random",
+        "b": "rules:red_flag_count",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": 0.0014
+      },
+      {
+        "a": "baseline:random",
+        "b": "transe:cosine",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": -0.0025
+      },
+      {
+        "a": "baseline:random",
+        "b": "transe:isolation_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": 0.0026
+      },
+      {
+        "a": "baseline:random",
+        "b": "transe:logistic_regression",
+        "top100_overlap": 1,
+        "rbo": 0.0021,
+        "spearman": -0.0019
+      },
+      {
+        "a": "baseline:random",
+        "b": "transe:random_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0001,
+        "spearman": 0.0005
+      },
+      {
+        "a": "owl2vec:cosine",
+        "b": "owl2vec:isolation_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": -0.6052
+      },
+      {
+        "a": "owl2vec:cosine",
+        "b": "owl2vec:logistic_regression",
+        "top100_overlap": 2,
+        "rbo": 0.0114,
+        "spearman": 0.2183
+      },
+      {
+        "a": "owl2vec:cosine",
+        "b": "owl2vec:random_forest",
+        "top100_overlap": 17,
+        "rbo": 0.1195,
+        "spearman": 0.233
+      },
+      {
+        "a": "owl2vec:cosine",
+        "b": "rules:controller",
+        "top100_overlap": 0,
+        "rbo": 0.0006,
+        "spearman": -0.079
+      },
+      {
+        "a": "owl2vec:cosine",
+        "b": "rules:hub",
+        "top100_overlap": 1,
+        "rbo": 0.0053,
+        "spearman": 0.1968
+      },
+      {
+        "a": "owl2vec:cosine",
+        "b": "rules:layering",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": -0.1044
+      },
+      {
+        "a": "owl2vec:cosine",
+        "b": "rules:officer",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": -0.1601
+      },
+      {
+        "a": "owl2vec:cosine",
+        "b": "rules:red_flag_count",
+        "top100_overlap": 0,
+        "rbo": 0.0001,
+        "spearman": 0.161
+      },
+      {
+        "a": "owl2vec:cosine",
+        "b": "transe:cosine",
+        "top100_overlap": 0,
+        "rbo": 0.0001,
+        "spearman": 0.03
+      },
+      {
+        "a": "owl2vec:cosine",
+        "b": "transe:isolation_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": -0.1692
+      },
+      {
+        "a": "owl2vec:cosine",
+        "b": "transe:logistic_regression",
+        "top100_overlap": 0,
+        "rbo": 0.0005,
+        "spearman": -0.0073
+      },
+      {
+        "a": "owl2vec:cosine",
+        "b": "transe:random_forest",
+        "top100_overlap": 2,
+        "rbo": 0.0054,
+        "spearman": -0.0867
+      },
+      {
+        "a": "owl2vec:isolation_forest",
+        "b": "owl2vec:logistic_regression",
+        "top100_overlap": 1,
+        "rbo": 0.0018,
+        "spearman": -0.0206
+      },
+      {
+        "a": "owl2vec:isolation_forest",
+        "b": "owl2vec:random_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": -0.0144
+      },
+      {
+        "a": "owl2vec:isolation_forest",
+        "b": "rules:controller",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": 0.0291
+      },
+      {
+        "a": "owl2vec:isolation_forest",
+        "b": "rules:hub",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": -0.0635
+      },
+      {
+        "a": "owl2vec:isolation_forest",
+        "b": "rules:layering",
+        "top100_overlap": 1,
+        "rbo": 0.0025,
+        "spearman": 0.0759
+      },
+      {
+        "a": "owl2vec:isolation_forest",
+        "b": "rules:officer",
+        "top100_overlap": 0,
+        "rbo": 0.0015,
+        "spearman": 0.1284
+      },
+      {
+        "a": "owl2vec:isolation_forest",
+        "b": "rules:red_flag_count",
+        "top100_overlap": 0,
+        "rbo": 0.001,
+        "spearman": -0.0381
+      },
+      {
+        "a": "owl2vec:isolation_forest",
+        "b": "transe:cosine",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": -0.0095
+      },
+      {
+        "a": "owl2vec:isolation_forest",
+        "b": "transe:isolation_forest",
+        "top100_overlap": 6,
+        "rbo": 0.0614,
+        "spearman": 0.1258
+      },
+      {
+        "a": "owl2vec:isolation_forest",
+        "b": "transe:logistic_regression",
+        "top100_overlap": 0,
+        "rbo": 0.0002,
+        "spearman": 0.0247
+      },
+      {
+        "a": "owl2vec:isolation_forest",
+        "b": "transe:random_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": 0.0942
+      },
+      {
+        "a": "owl2vec:logistic_regression",
+        "b": "owl2vec:random_forest",
+        "top100_overlap": 17,
+        "rbo": 0.1246,
+        "spearman": 0.83
+      },
+      {
+        "a": "owl2vec:logistic_regression",
+        "b": "rules:controller",
+        "top100_overlap": 3,
+        "rbo": 0.0152,
+        "spearman": 0.0848
+      },
+      {
+        "a": "owl2vec:logistic_regression",
+        "b": "rules:hub",
+        "top100_overlap": 2,
+        "rbo": 0.0106,
+        "spearman": 0.5266
+      },
+      {
+        "a": "owl2vec:logistic_regression",
+        "b": "rules:layering",
+        "top100_overlap": 1,
+        "rbo": 0.002,
+        "spearman": 0.0708
+      },
+      {
+        "a": "owl2vec:logistic_regression",
+        "b": "rules:officer",
+        "top100_overlap": 0,
+        "rbo": 0.0002,
+        "spearman": 0.1137
+      },
+      {
+        "a": "owl2vec:logistic_regression",
+        "b": "rules:red_flag_count",
+        "top100_overlap": 1,
+        "rbo": 0.003,
+        "spearman": 0.5425
+      },
+      {
+        "a": "owl2vec:logistic_regression",
+        "b": "transe:cosine",
+        "top100_overlap": 0,
+        "rbo": 0.0001,
+        "spearman": 0.128
+      },
+      {
+        "a": "owl2vec:logistic_regression",
+        "b": "transe:isolation_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0004,
+        "spearman": 0.0179
+      },
+      {
+        "a": "owl2vec:logistic_regression",
+        "b": "transe:logistic_regression",
+        "top100_overlap": 1,
+        "rbo": 0.008,
+        "spearman": 0.1933
+      },
+      {
+        "a": "owl2vec:logistic_regression",
+        "b": "transe:random_forest",
+        "top100_overlap": 1,
+        "rbo": 0.0047,
+        "spearman": 0.2845
+      },
+      {
+        "a": "owl2vec:random_forest",
+        "b": "rules:controller",
+        "top100_overlap": 0,
+        "rbo": 0.0007,
+        "spearman": 0.0496
+      },
+      {
+        "a": "owl2vec:random_forest",
+        "b": "rules:hub",
+        "top100_overlap": 6,
+        "rbo": 0.0248,
+        "spearman": 0.4959
+      },
+      {
+        "a": "owl2vec:random_forest",
+        "b": "rules:layering",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": 0.0582
+      },
+      {
+        "a": "owl2vec:random_forest",
+        "b": "rules:officer",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": 0.1154
+      },
+      {
+        "a": "owl2vec:random_forest",
+        "b": "rules:red_flag_count",
+        "top100_overlap": 1,
+        "rbo": 0.0054,
+        "spearman": 0.5086
+      },
+      {
+        "a": "owl2vec:random_forest",
+        "b": "transe:cosine",
+        "top100_overlap": 0,
+        "rbo": 0.0006,
+        "spearman": 0.1184
+      },
+      {
+        "a": "owl2vec:random_forest",
+        "b": "transe:isolation_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0004,
+        "spearman": 0.0227
+      },
+      {
+        "a": "owl2vec:random_forest",
+        "b": "transe:logistic_regression",
+        "top100_overlap": 1,
+        "rbo": 0.0022,
+        "spearman": 0.1834
+      },
+      {
+        "a": "owl2vec:random_forest",
+        "b": "transe:random_forest",
+        "top100_overlap": 2,
+        "rbo": 0.0084,
+        "spearman": 0.2771
+      },
+      {
+        "a": "rules:controller",
+        "b": "rules:hub",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": 0.163
+      },
+      {
+        "a": "rules:controller",
+        "b": "rules:layering",
+        "top100_overlap": 1,
+        "rbo": 0.0061,
+        "spearman": 0.1258
+      },
+      {
+        "a": "rules:controller",
+        "b": "rules:officer",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": 0.0661
+      },
+      {
+        "a": "rules:controller",
+        "b": "rules:red_flag_count",
+        "top100_overlap": 1,
+        "rbo": 0.0138,
+        "spearman": 0.1854
+      },
+      {
+        "a": "rules:controller",
+        "b": "transe:cosine",
+        "top100_overlap": 3,
+        "rbo": 0.0105,
+        "spearman": 0.0202
+      },
+      {
+        "a": "rules:controller",
+        "b": "transe:isolation_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": 0.0281
+      },
+      {
+        "a": "rules:controller",
+        "b": "transe:logistic_regression",
+        "top100_overlap": 0,
+        "rbo": 0.0004,
+        "spearman": 0.0277
+      },
+      {
+        "a": "rules:controller",
+        "b": "transe:random_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": 0.0577
+      },
+      {
+        "a": "rules:hub",
+        "b": "rules:layering",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": 0.077
+      },
+      {
+        "a": "rules:hub",
+        "b": "rules:officer",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": 0.057
+      },
+      {
+        "a": "rules:hub",
+        "b": "rules:red_flag_count",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": 0.9395
+      },
+      {
+        "a": "rules:hub",
+        "b": "transe:cosine",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": 0.1231
+      },
+      {
+        "a": "rules:hub",
+        "b": "transe:isolation_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0001,
+        "spearman": -0.0042
+      },
+      {
+        "a": "rules:hub",
+        "b": "transe:logistic_regression",
+        "top100_overlap": 2,
+        "rbo": 0.0093,
+        "spearman": 0.1846
+      },
+      {
+        "a": "rules:hub",
+        "b": "transe:random_forest",
+        "top100_overlap": 11,
+        "rbo": 0.0679,
+        "spearman": 0.266
+      },
+      {
+        "a": "rules:layering",
+        "b": "rules:officer",
+        "top100_overlap": 0,
+        "rbo": 0.0009,
+        "spearman": 0.0561
+      },
+      {
+        "a": "rules:layering",
+        "b": "rules:red_flag_count",
+        "top100_overlap": 10,
+        "rbo": 0.0401,
+        "spearman": 0.1147
+      },
+      {
+        "a": "rules:layering",
+        "b": "transe:cosine",
+        "top100_overlap": 0,
+        "rbo": 0.0001,
+        "spearman": 0.0091
+      },
+      {
+        "a": "rules:layering",
+        "b": "transe:isolation_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0007,
+        "spearman": 0.0493
+      },
+      {
+        "a": "rules:layering",
+        "b": "transe:logistic_regression",
+        "top100_overlap": 1,
+        "rbo": 0.01,
+        "spearman": 0.0296
+      },
+      {
+        "a": "rules:layering",
+        "b": "transe:random_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": 0.0606
+      },
+      {
+        "a": "rules:officer",
+        "b": "rules:red_flag_count",
+        "top100_overlap": 3,
+        "rbo": 0.0094,
+        "spearman": 0.1074
+      },
+      {
+        "a": "rules:officer",
+        "b": "transe:cosine",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": 0.076
+      },
+      {
+        "a": "rules:officer",
+        "b": "transe:isolation_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0009,
+        "spearman": 0.0639
+      },
+      {
+        "a": "rules:officer",
+        "b": "transe:logistic_regression",
+        "top100_overlap": 1,
+        "rbo": 0.0054,
+        "spearman": 0.107
+      },
+      {
+        "a": "rules:officer",
+        "b": "transe:random_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0007,
+        "spearman": 0.1705
+      },
+      {
+        "a": "rules:red_flag_count",
+        "b": "transe:cosine",
+        "top100_overlap": 1,
+        "rbo": 0.0012,
+        "spearman": 0.1332
+      },
+      {
+        "a": "rules:red_flag_count",
+        "b": "transe:isolation_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": 0.0068
+      },
+      {
+        "a": "rules:red_flag_count",
+        "b": "transe:logistic_regression",
+        "top100_overlap": 1,
+        "rbo": 0.0035,
+        "spearman": 0.2045
+      },
+      {
+        "a": "rules:red_flag_count",
+        "b": "transe:random_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0002,
+        "spearman": 0.2953
+      },
+      {
+        "a": "transe:cosine",
+        "b": "transe:isolation_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": -0.4258
+      },
+      {
+        "a": "transe:cosine",
+        "b": "transe:logistic_regression",
+        "top100_overlap": 11,
+        "rbo": 0.0759,
+        "spearman": 0.6082
+      },
+      {
+        "a": "transe:cosine",
+        "b": "transe:random_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0004,
+        "spearman": 0.2697
+      },
+      {
+        "a": "transe:isolation_forest",
+        "b": "transe:logistic_regression",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": -0.2585
+      },
+      {
+        "a": "transe:isolation_forest",
+        "b": "transe:random_forest",
+        "top100_overlap": 0,
+        "rbo": 0.0,
+        "spearman": 0.1586
+      },
+      {
+        "a": "transe:logistic_regression",
+        "b": "transe:random_forest",
+        "top100_overlap": 9,
+        "rbo": 0.0605,
+        "spearman": 0.4685
+      }
+    ]
+  },
+  "layer2": {
+    "rules:hub": {
+      "auc": 0.55,
+      "auc_ci95": [
+        0.5298,
+        0.5701
+      ],
+      "average_precision": 0.0065,
+      "positive_rate": 0.00602,
+      "median_rank_plants": 25445,
+      "median_rank_twins": 27895,
+      "recall_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "precision_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "precision_at_adjusted": {
+        "100": -0.0061,
+        "300": -0.0061,
+        "500": -0.0061
+      },
+      "twin_fpr_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "by_family": {
+        "hub": {
+          "n": 80,
+          "median_rank": 9135,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "chain": {
+          "n": 90,
+          "median_rank": 25856,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "controller": {
+          "n": 190,
+          "median_rank": 27020,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "officer_overlay": {
+          "n": 161,
+          "median_rank": 25302,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        }
+      },
+      "by_structure": {
+        "hub": {
+          "structures": 80,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        },
+        "chain": {
+          "structures": 21,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        },
+        "controller": {
+          "structures": 5,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        }
+      }
+    },
+    "rules:layering": {
+      "auc": 0.5742,
+      "auc_ci95": [
+        0.5494,
+        0.599
+      ],
+      "average_precision": 0.0251,
+      "positive_rate": 0.00602,
+      "median_rank_plants": 20251,
+      "median_rank_twins": 26328,
+      "recall_at": {
+        "100": 0.05,
+        "300": 0.09,
+        "500": 0.1
+      },
+      "precision_at": {
+        "100": 0.15,
+        "300": 0.09,
+        "500": 0.06
+      },
+      "precision_at_adjusted": {
+        "100": 0.1448,
+        "300": 0.0845,
+        "500": 0.0543
+      },
+      "twin_fpr_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "by_family": {
+        "hub": {
+          "n": 80,
+          "median_rank": 21433,
+          "recall_at": {
+            "100": 0.0125,
+            "300": 0.025,
+            "500": 0.0375
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "chain": {
+          "n": 90,
+          "median_rank": 1701,
+          "recall_at": {
+            "100": 0.1667,
+            "300": 0.3,
+            "500": 0.3333
+          },
+          "recall_at_100_without_overlay": 0.1765
+        },
+        "controller": {
+          "n": 190,
+          "median_rank": 24959,
+          "recall_at": {
+            "100": 0.0211,
+            "300": 0.0368,
+            "500": 0.0421
+          },
+          "recall_at_100_without_overlay": 0.0222
+        },
+        "officer_overlay": {
+          "n": 161,
+          "median_rank": 20616,
+          "recall_at": {
+            "100": 0.0559,
+            "300": 0.1242,
+            "500": 0.1366
+          },
+          "recall_at_100_without_overlay": 0.0
+        }
+      },
+      "by_structure": {
+        "hub": {
+          "structures": 80,
+          "recall_at": {
+            "100": 0.0125,
+            "300": 0.025,
+            "500": 0.0375
+          }
+        },
+        "chain": {
+          "structures": 21,
+          "recall_at": {
+            "100": 0.4286,
+            "300": 0.6667,
+            "500": 0.7143
+          }
+        },
+        "controller": {
+          "structures": 5,
+          "recall_at": {
+            "100": 0.6,
+            "300": 0.8,
+            "500": 0.8
+          }
+        }
+      }
+    },
+    "rules:controller": {
+      "auc": 0.7841,
+      "auc_ci95": [
+        0.7491,
+        0.819
+      ],
+      "average_precision": 0.0902,
+      "positive_rate": 0.00602,
+      "median_rank_plants": 2078,
+      "median_rank_twins": 23910,
+      "recall_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.01
+      },
+      "precision_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.006
+      },
+      "precision_at_adjusted": {
+        "100": -0.0061,
+        "300": -0.0061,
+        "500": -0.0
+      },
+      "twin_fpr_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "by_family": {
+        "hub": {
+          "n": 80,
+          "median_rank": 14493,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "chain": {
+          "n": 90,
+          "median_rank": 29659,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0111
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "controller": {
+          "n": 190,
+          "median_rank": 594,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0158
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "officer_overlay": {
+          "n": 161,
+          "median_rank": 1382,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0124
+          },
+          "recall_at_100_without_overlay": 0.0
+        }
+      },
+      "by_structure": {
+        "hub": {
+          "structures": 80,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        },
+        "chain": {
+          "structures": 21,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0476
+          }
+        },
+        "controller": {
+          "structures": 5,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.2
+          }
+        }
+      }
+    },
+    "rules:officer": {
+      "auc": 0.764,
+      "auc_ci95": [
+        0.7347,
+        0.7933
+      ],
+      "average_precision": 0.0539,
+      "positive_rate": 0.00602,
+      "median_rank_plants": 1631,
+      "median_rank_twins": 22697,
+      "recall_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "precision_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "precision_at_adjusted": {
+        "100": -0.0061,
+        "300": -0.0061,
+        "500": -0.0061
+      },
+      "twin_fpr_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "by_family": {
+        "hub": {
+          "n": 80,
+          "median_rank": 3164,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "chain": {
+          "n": 90,
+          "median_rank": 1604,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "controller": {
+          "n": 190,
+          "median_rank": 1636,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "officer_overlay": {
+          "n": 161,
+          "median_rank": 1128,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        }
+      },
+      "by_structure": {
+        "hub": {
+          "structures": 80,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        },
+        "chain": {
+          "structures": 21,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        },
+        "controller": {
+          "structures": 5,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        }
+      }
+    },
+    "rules:red_flag_count": {
+      "auc": 0.7186,
+      "auc_ci95": [
+        0.6954,
+        0.7418
+      ],
+      "average_precision": 0.0199,
+      "positive_rate": 0.00602,
+      "median_rank_plants": 16273,
+      "median_rank_twins": 28442,
+      "recall_at": {
+        "100": 0.01,
+        "300": 0.05,
+        "500": 0.0533
+      },
+      "precision_at": {
+        "100": 0.03,
+        "300": 0.05,
+        "500": 0.032
+      },
+      "precision_at_adjusted": {
+        "100": 0.0241,
+        "300": 0.0442,
+        "500": 0.0261
+      },
+      "twin_fpr_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "by_family": {
+        "hub": {
+          "n": 80,
+          "median_rank": 4581,
+          "recall_at": {
+            "100": 0.0375,
+            "300": 0.1625,
+            "500": 0.175
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "chain": {
+          "n": 90,
+          "median_rank": 15727,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0778,
+            "500": 0.0778
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "controller": {
+          "n": 190,
+          "median_rank": 16365,
+          "recall_at": {
+            "100": 0.0158,
+            "300": 0.0474,
+            "500": 0.0526
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "officer_overlay": {
+          "n": 161,
+          "median_rank": 15475,
+          "recall_at": {
+            "100": 0.0186,
+            "300": 0.0807,
+            "500": 0.0807
+          },
+          "recall_at_100_without_overlay": 0.0
+        }
+      },
+      "by_structure": {
+        "hub": {
+          "structures": 80,
+          "recall_at": {
+            "100": 0.0375,
+            "300": 0.1625,
+            "500": 0.175
+          }
+        },
+        "chain": {
+          "structures": 21,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.2381,
+            "500": 0.2381
+          }
+        },
+        "controller": {
+          "structures": 5,
+          "recall_at": {
+            "100": 0.2,
+            "300": 0.2,
+            "500": 0.2
+          }
+        }
+      }
+    },
+    "baseline:random": {
+      "auc": 0.472,
+      "auc_ci95": [
+        0.4399,
+        0.504
+      ],
+      "average_precision": 0.0056,
+      "positive_rate": 0.00602,
+      "median_rank_plants": 26171,
+      "median_rank_twins": 26806,
+      "recall_at": {
+        "100": 0.0033,
+        "300": 0.0067,
+        "500": 0.01
+      },
+      "precision_at": {
+        "100": 0.01,
+        "300": 0.0067,
+        "500": 0.006
+      },
+      "precision_at_adjusted": {
+        "100": 0.004,
+        "300": 0.0006,
+        "500": -0.0
+      },
+      "twin_fpr_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.01
+      },
+      "by_family": {
+        "hub": {
+          "n": 80,
+          "median_rank": 24461,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0125
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "chain": {
+          "n": 90,
+          "median_rank": 25078,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "controller": {
+          "n": 190,
+          "median_rank": 27589,
+          "recall_at": {
+            "100": 0.0053,
+            "300": 0.0105,
+            "500": 0.0105
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "officer_overlay": {
+          "n": 161,
+          "median_rank": 25550,
+          "recall_at": {
+            "100": 0.0062,
+            "300": 0.0124,
+            "500": 0.0186
+          },
+          "recall_at_100_without_overlay": 0.0
+        }
+      },
+      "by_structure": {
+        "hub": {
+          "structures": 80,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0125
+          }
+        },
+        "chain": {
+          "structures": 21,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        },
+        "controller": {
+          "structures": 5,
+          "recall_at": {
+            "100": 0.2,
+            "300": 0.2,
+            "500": 0.2
+          }
+        }
+      }
+    },
+    "transe:isolation_forest": {
+      "auc": 0.3967,
+      "auc_ci95": [
+        0.364,
+        0.4294
+      ],
+      "average_precision": 0.0046,
+      "positive_rate": 0.00602,
+      "median_rank_plants": 31945,
+      "median_rank_twins": 26572,
+      "recall_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "precision_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "precision_at_adjusted": {
+        "100": -0.0061,
+        "300": -0.0061,
+        "500": -0.0061
+      },
+      "twin_fpr_at": {
+        "100": 0.0,
+        "300": 0.005,
+        "500": 0.005
+      },
+      "by_family": {
+        "hub": {
+          "n": 80,
+          "median_rank": 31430,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "chain": {
+          "n": 90,
+          "median_rank": 21482,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "controller": {
+          "n": 190,
+          "median_rank": 35389,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "officer_overlay": {
+          "n": 161,
+          "median_rank": 32872,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        }
+      },
+      "by_structure": {
+        "hub": {
+          "structures": 80,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        },
+        "chain": {
+          "structures": 21,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        },
+        "controller": {
+          "structures": 5,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        }
+      }
+    },
+    "transe:random_forest": {
+      "auc": 0.6118,
+      "auc_ci95": [
+        0.5859,
+        0.6378
+      ],
+      "average_precision": 0.0074,
+      "positive_rate": 0.00602,
+      "median_rank_plants": 17341,
+      "median_rank_twins": 26997,
+      "recall_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "precision_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "precision_at_adjusted": {
+        "100": -0.0061,
+        "300": -0.0061,
+        "500": -0.0061
+      },
+      "twin_fpr_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "by_family": {
+        "hub": {
+          "n": 80,
+          "median_rank": 14667,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "chain": {
+          "n": 90,
+          "median_rank": 17195,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "controller": {
+          "n": 190,
+          "median_rank": 18224,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "officer_overlay": {
+          "n": 161,
+          "median_rank": 15643,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        }
+      },
+      "by_structure": {
+        "hub": {
+          "structures": 80,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        },
+        "chain": {
+          "structures": 21,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        },
+        "controller": {
+          "structures": 5,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        }
+      }
+    },
+    "transe:logistic_regression": {
+      "auc": 0.4738,
+      "auc_ci95": [
+        0.4436,
+        0.5041
+      ],
+      "average_precision": 0.0053,
+      "positive_rate": 0.00602,
+      "median_rank_plants": 26968,
+      "median_rank_twins": 27752,
+      "recall_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "precision_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "precision_at_adjusted": {
+        "100": -0.0061,
+        "300": -0.0061,
+        "500": -0.0061
+      },
+      "twin_fpr_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "by_family": {
+        "hub": {
+          "n": 80,
+          "median_rank": 21232,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "chain": {
+          "n": 90,
+          "median_rank": 29935,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "controller": {
+          "n": 190,
+          "median_rank": 27973,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "officer_overlay": {
+          "n": 161,
+          "median_rank": 25327,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        }
+      },
+      "by_structure": {
+        "hub": {
+          "structures": 80,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        },
+        "chain": {
+          "structures": 21,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        },
+        "controller": {
+          "structures": 5,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        }
+      }
+    },
+    "transe:cosine": {
+      "auc": 0.6957,
+      "auc_ci95": [
+        0.6674,
+        0.724
+      ],
+      "average_precision": 0.0137,
+      "positive_rate": 0.00602,
+      "median_rank_plants": 12193,
+      "median_rank_twins": 29216,
+      "recall_at": {
+        "100": 0.0067,
+        "300": 0.0167,
+        "500": 0.0333
+      },
+      "precision_at": {
+        "100": 0.02,
+        "300": 0.0167,
+        "500": 0.02
+      },
+      "precision_at_adjusted": {
+        "100": 0.0141,
+        "300": 0.0107,
+        "500": 0.0141
+      },
+      "twin_fpr_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "by_family": {
+        "hub": {
+          "n": 80,
+          "median_rank": 13256,
+          "recall_at": {
+            "100": 0.0125,
+            "300": 0.0125,
+            "500": 0.0375
+          },
+          "recall_at_100_without_overlay": 0.025
+        },
+        "chain": {
+          "n": 90,
+          "median_rank": 16298,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0222
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "controller": {
+          "n": 190,
+          "median_rank": 10618,
+          "recall_at": {
+            "100": 0.0105,
+            "300": 0.0263,
+            "500": 0.0474
+          },
+          "recall_at_100_without_overlay": 0.0222
+        },
+        "officer_overlay": {
+          "n": 161,
+          "median_rank": 10286,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0124,
+            "500": 0.0311
+          },
+          "recall_at_100_without_overlay": 0.0
+        }
+      },
+      "by_structure": {
+        "hub": {
+          "structures": 80,
+          "recall_at": {
+            "100": 0.0125,
+            "300": 0.0125,
+            "500": 0.0375
+          }
+        },
+        "chain": {
+          "structures": 21,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0952
+          }
+        },
+        "controller": {
+          "structures": 5,
+          "recall_at": {
+            "100": 0.4,
+            "300": 0.4,
+            "500": 0.6
+          }
+        }
+      }
+    },
+    "owl2vec:isolation_forest": {
+      "auc": 0.4637,
+      "auc_ci95": [
+        0.4308,
+        0.4966
+      ],
+      "average_precision": 0.0054,
+      "positive_rate": 0.00602,
+      "median_rank_plants": 27447,
+      "median_rank_twins": 26989,
+      "recall_at": {
+        "100": 0.0033,
+        "300": 0.0033,
+        "500": 0.0067
+      },
+      "precision_at": {
+        "100": 0.01,
+        "300": 0.0033,
+        "500": 0.004
+      },
+      "precision_at_adjusted": {
+        "100": 0.004,
+        "300": -0.0027,
+        "500": -0.002
+      },
+      "twin_fpr_at": {
+        "100": 0.0,
+        "300": 0.005,
+        "500": 0.01
+      },
+      "by_family": {
+        "hub": {
+          "n": 80,
+          "median_rank": 27547,
+          "recall_at": {
+            "100": 0.0125,
+            "300": 0.0125,
+            "500": 0.0125
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "chain": {
+          "n": 90,
+          "median_rank": 16966,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "controller": {
+          "n": 190,
+          "median_rank": 30466,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0053
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "officer_overlay": {
+          "n": 161,
+          "median_rank": 24969,
+          "recall_at": {
+            "100": 0.0062,
+            "300": 0.0062,
+            "500": 0.0062
+          },
+          "recall_at_100_without_overlay": 0.0
+        }
+      },
+      "by_structure": {
+        "hub": {
+          "structures": 80,
+          "recall_at": {
+            "100": 0.0125,
+            "300": 0.0125,
+            "500": 0.0125
+          }
+        },
+        "chain": {
+          "structures": 21,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        },
+        "controller": {
+          "structures": 5,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.2
+          }
+        }
+      }
+    },
+    "owl2vec:random_forest": {
+      "auc": 0.5944,
+      "auc_ci95": [
+        0.5661,
+        0.6227
+      ],
+      "average_precision": 0.0072,
+      "positive_rate": 0.00602,
+      "median_rank_plants": 17613,
+      "median_rank_twins": 30420,
+      "recall_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "precision_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "precision_at_adjusted": {
+        "100": -0.0061,
+        "300": -0.0061,
+        "500": -0.0061
+      },
+      "twin_fpr_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "by_family": {
+        "hub": {
+          "n": 80,
+          "median_rank": 11593,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "chain": {
+          "n": 90,
+          "median_rank": 13671,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "controller": {
+          "n": 190,
+          "median_rank": 21448,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "officer_overlay": {
+          "n": 161,
+          "median_rank": 14087,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        }
+      },
+      "by_structure": {
+        "hub": {
+          "structures": 80,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        },
+        "chain": {
+          "structures": 21,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        },
+        "controller": {
+          "structures": 5,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        }
+      }
+    },
+    "owl2vec:logistic_regression": {
+      "auc": 0.6168,
+      "auc_ci95": [
+        0.5906,
+        0.643
+      ],
+      "average_precision": 0.0078,
+      "positive_rate": 0.00602,
+      "median_rank_plants": 17996,
+      "median_rank_twins": 30954,
+      "recall_at": {
+        "100": 0.0,
+        "300": 0.0033,
+        "500": 0.0067
+      },
+      "precision_at": {
+        "100": 0.0,
+        "300": 0.0033,
+        "500": 0.004
+      },
+      "precision_at_adjusted": {
+        "100": -0.0061,
+        "300": -0.0027,
+        "500": -0.002
+      },
+      "twin_fpr_at": {
+        "100": 0.0,
+        "300": 0.0,
+        "500": 0.0
+      },
+      "by_family": {
+        "hub": {
+          "n": 80,
+          "median_rank": 8394,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0125,
+            "500": 0.025
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "chain": {
+          "n": 90,
+          "median_rank": 14664,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "controller": {
+          "n": 190,
+          "median_rank": 20333,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "officer_overlay": {
+          "n": 161,
+          "median_rank": 14608,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        }
+      },
+      "by_structure": {
+        "hub": {
+          "structures": 80,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0125,
+            "500": 0.025
+          }
+        },
+        "chain": {
+          "structures": 21,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        },
+        "controller": {
+          "structures": 5,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        }
+      }
+    },
+    "owl2vec:cosine": {
+      "auc": 0.5159,
+      "auc_ci95": [
+        0.4809,
+        0.551
+      ],
+      "average_precision": 0.0068,
+      "positive_rate": 0.00602,
+      "median_rank_plants": 22696,
+      "median_rank_twins": 24277,
+      "recall_at": {
+        "100": 0.0067,
+        "300": 0.01,
+        "500": 0.0133
+      },
+      "precision_at": {
+        "100": 0.02,
+        "300": 0.01,
+        "500": 0.008
+      },
+      "precision_at_adjusted": {
+        "100": 0.0141,
+        "300": 0.004,
+        "500": 0.002
+      },
+      "twin_fpr_at": {
+        "100": 0.0,
+        "300": 0.005,
+        "500": 0.005
+      },
+      "by_family": {
+        "hub": {
+          "n": 80,
+          "median_rank": 15062,
+          "recall_at": {
+            "100": 0.025,
+            "300": 0.0375,
+            "500": 0.05
+          },
+          "recall_at_100_without_overlay": 0.025
+        },
+        "chain": {
+          "n": 90,
+          "median_rank": 41348,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "controller": {
+          "n": 190,
+          "median_rank": 19020,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0053,
+            "500": 0.0053
+          },
+          "recall_at_100_without_overlay": 0.0
+        },
+        "officer_overlay": {
+          "n": 161,
+          "median_rank": 24279,
+          "recall_at": {
+            "100": 0.0062,
+            "300": 0.0124,
+            "500": 0.0186
+          },
+          "recall_at_100_without_overlay": 0.0
+        }
+      },
+      "by_structure": {
+        "hub": {
+          "structures": 80,
+          "recall_at": {
+            "100": 0.025,
+            "300": 0.0375,
+            "500": 0.05
+          }
+        },
+        "chain": {
+          "structures": 21,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.0,
+            "500": 0.0
+          }
+        },
+        "controller": {
+          "structures": 5,
+          "recall_at": {
+            "100": 0.0,
+            "300": 0.2,
+            "500": 0.2
+          }
+        }
+      }
+    }
+  },
+  "layer1_pool": {
+    "lists": {
+      "rules": "red_flag_count",
+      "owl2vec": "owl2vec:isolation_forest",
+      "transe": "transe:isolation_forest"
+    },
+    "per_arm_real_100": {
+      "rules": 100,
+      "owl2vec": 100,
+      "transe": 100
+    },
+    "pooled": 294,
+    "base_rate": 50,
+    "repeat_rows": [
+      5,
+      12,
+      15,
+      16,
+      17,
+      26,
+      28,
+      32,
+      33,
+      34,
+      35,
+      37,
+      39,
+      48,
+      53,
+      69,
+      71,
+      77,
+      89,
+      95,
+      97,
+      103,
+      108,
+      113,
+      118,
+      119,
+      123,
+      124,
+      130,
+      136,
+      145,
+      147,
+      151,
+      158,
+      162,
+      167,
+      169,
+      171,
+      177,
+      180,
+      198,
+      210,
+      211,
+      213,
+      224,
+      225,
+      238,
+      239,
+      246,
+      253,
+      256,
+      260,
+      266,
+      267,
+      281,
+      283,
+      288,
+      290,
+      291,
+      294,
+      301,
+      303,
+      306,
+      309,
+      311,
+      314,
+      328,
+      332
+    ],
+    "plant_share_raw_top100": {
+      "rules:hub": 0,
+      "rules:layering": 15,
+      "rules:controller": 0,
+      "rules:officer": 0,
+      "rules:red_flag_count": 3,
+      "baseline:random": 1,
+      "transe:isolation_forest": 0,
+      "transe:random_forest": 0,
+      "transe:logistic_regression": 0,
+      "transe:cosine": 2,
+      "owl2vec:isolation_forest": 1,
+      "owl2vec:random_forest": 0,
+      "owl2vec:logistic_regression": 0,
+      "owl2vec:cosine": 2
+    }
+  }
+}
