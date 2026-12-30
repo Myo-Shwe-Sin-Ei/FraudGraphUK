@@ -427,7 +427,7 @@ The pool held 344 companies: 294 from the three judged lists and 50 random. Each
 - *Plants removed first.* Synthetic companies were stripped from each list before judging, and no judged list lost more than 3. Before stripping, the raw top 100s held 15 plants for the layering rule, 3 for the red-flag count, 2 for each cosine detector and 1 each for the OWL2Vec\* isolation forest and the random ordering.
 
 **What the judge found.** Of the 23 companies judged A, 19 fall into five shape types, and none of them is a count:
-- 5 controlled by one nominee company that controls 1,126 companies
+- 5 controlled by one nominee company that controls over a thousand
 - 4 non-trading vehicle companies whose corporate trustee ceased on a single day and was replaced by a "no registrable person" statement
 - 5 professionally administered vehicle companies held for an unnamed party
 - 2 with an owner filed without a country or registration number
